@@ -20,7 +20,7 @@ let package = Package(
             teamIdentifier: "347R3MZ6QA",
             displayVersion: "1.0",
             bundleVersion: "1",
-            appIcon: .asset("AppIcon"),
+            appIcon: .placeholder(icon: .dog),
             accentColor: .presetColor(.orange),
             supportedDeviceFamilies: [
                 .pad,
